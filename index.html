@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberBoard K-1 | Ultimate Mechanical Keyboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hidden Radio Inputs for Color Themes -->
+  <input type="radio" id="theme-black" name="color-theme" checked class="theme-radio">
+  <input type="radio" id="theme-silver" name="color-theme" class="theme-radio">
+  <input type="radio" id="theme-purple" name="color-theme" class="theme-radio">
+
+  <!-- Sticky Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">CYBER<span>BOARD</span></a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#switches">Switches</a>
+        <a href="#sound">Sound Profile</a>
+        <a href="#specs">Specs</a>
+      </nav>
+      <a href="#modal-preorder" class="btn btn-secondary">Pre-Order</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="badge">Next-Gen Acoustics</span>
+          <h1>Precision Typing, Redefined.</h1>
+          <p>Engineered with a CNC-machined aluminum body, hot-swappable PCB, and custom-tuned gaskets for an unmatchable acoustic profile.</p>
+          
+          <!-- Dynamic Color Theme Selector -->
+          <div class="color-picker-wrapper">
+            <span class="color-picker-label">Select Case Finish:</span>
+            <div class="color-options">
+              <label for="theme-black" class="color-dot dot-black" title="Matte Black"></label>
+              <label for="theme-silver" class="color-dot dot-silver" title="Cyber Silver"></label>
+              <label for="theme-purple" class="color-dot dot-purple" title="Neon Purple"></label>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#modal-preorder" class="btn btn-primary">Order Now — $249</a>
+            <a href="#switches" class="btn btn-outline">Explore Switches</a>
+          </div>
+        </div>
+        
+        <!-- Hero Visual Display -->
+        <div class="hero-visual">
+          <div class="product-card-3d">
+            <div class="keyboard-preview">
+              <span class="preview-tag">Custom Finish Applied</span>
+              <div class="keyboard-graphic">
+                <div class="key-row">
+                  <span class="key accent">ESC</span>
+                  <span class="key">Q</span><span class="key">W</span><span class="key">E</span><span class="key">R</span><span class="key">T</span><span class="key">Y</span>
+                </div>
+                <div class="key-row">
+                  <span class="key wide">CTRL</span>
+                  <span class="key">A</span><span class="key">S</span><span class="key">D</span><span class="key">F</span><span class="key">G</span>
+                </div>
+                <div class="key-row">
+                  <span class="key space">SPACE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-title">
+          <h2>Mastered Engineering</h2>
+          <p>Every detail tailored for performance, sound signature, and ergonomics.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="card-icon">01</div>
+            <h3>Gasket Mount Design</h3>
+            <p>Poron foam dampening strips provide a flexible cushion, yielding a pleasant acoustics profile and reduced finger fatigue.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon">02</div>
+            <h3>Hot-Swappable PCB</h3>
+            <p>Easily swap out 3-pin and 5-pin MX mechanical switches in seconds without soldering.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon">03</div>
+            <h3>Tri-Mode Connectivity</h3>
+            <p>Seamlessly switch between 2.4GHz ultra-low latency wireless, Bluetooth 5.2, and wired USB-C.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Pure CSS Switch Preview Section -->
+    <section id="switches" class="switches-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Choose Your Feel</h2>
+          <p>Select your favorite switch type to preview tactile force and acoustic feel.</p>
+        </div>
+
+        <!-- Pure CSS Switch Selector using Radio Buttons -->
+        <div class="switch-picker">
+          <input type="radio" id="linear" name="switch-type" checked>
+          <input type="radio" id="tactile" name="switch-type">
+          <input type="radio" id="clicky" name="switch-type">
+
+          <div class="switch-tabs">
+            <label for="linear" class="tab-label label-linear">Linear Red</label>
+            <label for="tactile" class="tab-label label-tactile">Tactile Brown</label>
+            <label for="clicky" class="tab-label label-clicky">Clicky Blue</label>
+          </div>
+
+          <div class="switch-display">
+            <div class="switch-info info-linear">
+              <h3>Linear Red Switches</h3>
+              <p>Smooth, silent, and effortless keypresses ideal for gaming speed and quiet office environments.</p>
+              <div class="spec-bar"><span>Actuation Force:</span> 45g</div>
+            </div>
+            <div class="switch-info info-tactile">
+              <h3>Tactile Brown Switches</h3>
+              <p>A subtle bump feeling at activation provides feedback without loud clicking sound for balanced typing.</p>
+              <div class="spec-bar"><span>Actuation Force:</span> 55g</div>
+            </div>
+            <div class="switch-info info-clicky">
+              <h3>Clicky Blue Switches</h3>
+              <p>Audible click sound alongside a sharp tactile bump for enthusiasts who love satisfying sound feedback.</p>
+              <div class="spec-bar"><span>Actuation Force:</span> 60g</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sound Profile Section -->
+    <section id="sound" class="sound-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Signature Acoustic Profile</h2>
+          <p>Multi-layered dampening produces a deep, creamy sound frequency with zero rattle.</p>
+        </div>
+
+        <div class="sound-card">
+          <div class="sound-header">
+            <span class="sound-label">Acoustic Spectrum (Frequency Response)</span>
+            <span class="sound-value">440Hz — Deep Thock</span>
+          </div>
+
+          <div class="equalizer">
+            <div class="bar bar-1"></div>
+            <div class="bar bar-2"></div>
+            <div class="bar bar-3"></div>
+            <div class="bar bar-4"></div>
+            <div class="bar bar-5"></div>
+            <div class="bar bar-6"></div>
+            <div class="bar bar-7"></div>
+            <div class="bar bar-8"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Specifications Section -->
+    <section id="specs" class="specs-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Full Specifications</h2>
+          <p>Built for enthusiasts who demand precision down to the millimeter.</p>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-card">
+            <h4>Case Material</h4>
+            <p>CNC Anodized 6063 Aluminum</p>
+          </div>
+          <div class="spec-card">
+            <h4>Mounting Style</h4>
+            <p>Gasket Mount with Poron Dampener</p>
+          </div>
+          <div class="spec-card">
+            <h4>Polling Rate</h4>
+            <p>1000Hz (1ms response time)</p>
+          </div>
+          <div class="spec-card">
+            <h4>Keycap Material</h4>
+            <p>Double-shot PBT (OEM Profile)</p>
+          </div>
+          <div class="spec-card">
+            <h4>Battery Capacity</h4>
+            <p>4000mAh (Up to 200 hours RGB off)</p>
+          </div>
+          <div class="spec-card">
+            <h4>Weight</h4>
+            <p>1.85 kg (4.07 lbs)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 CYBERBOARD Inc. Crafted with pure HTML & CSS.</p>
+    </div>
+  </footer>
+
+  <!-- Pure CSS Pre-Order Modal Popup -->
+  <div id="modal-preorder" class="modal-overlay">
+    <div class="modal-box">
+      <a href="#" class="modal-close">&times;</a>
+      <h2>Reserve Your CyberBoard K-1</h2>
+      <p class="modal-sub">Batch 01 — Limited production run. Free express shipping included.</p>
+      
+      <form class="checkout-form" action="#" method="dialog">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Alex Mercer" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="alex@example.com" required>
+        </div>
+        <div class="form-group">
+          <label>Shipping Address</label>
+          <input type="text" placeholder="123 Innovation Way, Suite 400" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Complete Pre-Order — $249</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
